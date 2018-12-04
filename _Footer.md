@@ -1,0 +1,1 @@
+Want to try the game out? Check out the [game off](https://itch.io/jam/game-off-2018/rate/333948) page
