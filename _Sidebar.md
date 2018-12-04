@@ -1,5 +1,6 @@
 **Wiki**
 * [Home](https://github.com/edunad/timedonut/wiki)
+* [Help](https://github.com/edunad/timedonut/wiki/Help)
 
 **Walk through**
 
