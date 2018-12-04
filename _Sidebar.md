@@ -2,7 +2,7 @@
 * [Home](https://github.com/edunad/timedonut/wiki)
 * [Help](https://github.com/edunad/timedonut/wiki/Help)
 
-**Walk through**
+**Walk-through (SPOILERS)**
 
 * [Level 1](https://github.com/edunad/timedonut/wiki/%5BWalkthrough%5D-Level-1)
 * [Level 2](https://github.com/edunad/timedonut/wiki/%5BWalkthrough%5D-Level-2)
